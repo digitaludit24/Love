@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love ❤️</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family: Arial;
+text-align:center;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+max-width:420px;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff4b5c;
+color:white;
+}
+
+.no{
+background:#ddd;
+}
+
+#letter{
+display:none;
+margin-top:20px;
+}
+
+img{
+margin-top:20px;
+max-width:200px;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>💌 A Letter For You</h2>
+
+<button onclick="openLetter()">Open My Heart</button>
+
+<div id="letter">
+
+<p>
+My love ❤️<br><br>
+Even though miles separate us, my heart always finds you.<br>
+You are my favorite thought every day.<br>
+I can't wait for the moment when distance disappears
+and I can finally hug you.
+</p>
+
+<h3>Do you love me? 🥺</h3>
+
+<button class="yes" onclick="yes()">Yes ❤️</button>
+<button class="no" onclick="no()">No 😢</button>
+
+<div id="gif"></div>
+
+</div>
+
+</div>
+
+<script>
+
+let sadLevel = 0;
+
+function openLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+function no(){
+
+sadLevel++;
+
+let gif = document.getElementById("gif");
+
+if(sadLevel==1){
+gif.innerHTML='<img src="https://media.giphy.com/media/ROF8OQvDmxytW/giphy.gif">';
+}
+
+else if(sadLevel==2){
+gif.innerHTML='<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">';
+}
+
+else if(sadLevel>=3){
+gif.innerHTML='<img src="https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif">';
+}
+
+}
+
+function yes(){
+
+let gif = document.getElementById("gif");
+
+gif.innerHTML='<img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif"><h3>I love you too ❤️</h3>';
+
+}
+
+</script>
+
+</body>
+</html>
